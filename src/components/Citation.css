@@ -1,0 +1,82 @@
+.form_text_input {
+	height: 35px;
+	padding: 0px 8px;
+	font-size: 17px;
+	font-weight: 500;
+	outline: none;
+}
+
+.citation {
+	margin: 30px auto 30px auto;
+	display: flex;
+	justify-content: space-evenly;
+}
+
+.input_data {
+	margin: 10px;
+}
+
+.form_text_input {
+	margin: 15px 0;
+}
+
+.display_data {
+	margin: 10px;
+}
+
+.citation_btn {
+	font-size: 13px;
+	padding: 5px 5px;
+	font-weight: 500;
+	background-color: transparent;
+	border: 1px solid #333;
+	border-radius: 3px;
+	margin-right: 5px;
+	cursor: pointer;
+}
+
+.reset_btn {
+	font-size: 13px;
+	padding: 5px 5px;
+	font-weight: 500;
+	background-color: transparent;
+	border: 1px solid #333;
+	border-radius: 3px;
+	margin-left: 5px;
+	cursor: pointer;
+}
+
+.btns {
+	/* margin: 5px 0; */
+	font-size: 13px;
+	padding: 5px 5px;
+	font-weight: 500;
+	background-color: transparent;
+	border: 1px solid #333;
+	border-radius: 3px;
+	margin-right: 5px;
+	cursor: pointer;
+}
+
+.form_error {
+	color: red;
+}
+
+.user_data_title,
+.user_data_notes {
+	padding-top: 6px;
+	margin: 10px 0;
+}
+
+.user_data_notes {
+	display: flex;
+}
+#user_title,
+#user_notes {
+	margin-left: 4px;
+}
+
+#user_notes {
+	width: 365px;
+	height: 195px;
+}

@@ -1,0 +1,14 @@
+.citation_data {
+	width: 600px;
+	height: 400px;
+	font-size: 14px;
+	white-space: pre-wrap;
+	background-color: #f5f5f5;
+	padding: 12px;
+    border: 1px solid #333;
+}
+
+.citation_data > p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}

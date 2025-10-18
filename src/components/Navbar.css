@@ -1,0 +1,31 @@
+.navbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 0 30px;
+	border-bottom: 1px solid #e6e6e6;
+}
+.app_name {
+	padding: 10px 4px;
+}
+.app_name > h1 {
+	font-size: 32px;
+}
+
+.app_name > h5 {
+	font-size: 15px;
+}
+.navbar_links {
+	display: flex;
+	align-items: center;
+}
+
+.navbar_links > a {
+	display: flex;
+	align-items: center;
+	font-size: 17px;
+	font-weight: 600;
+	text-decoration: none;
+	padding: 0 15px;
+	color: #333;
+}

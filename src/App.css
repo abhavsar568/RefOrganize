@@ -1,0 +1,15 @@
+.header {
+	width: 100%;
+	height: 200px;
+	padding: 60px 50px;
+}
+
+.heading {
+	font-size: 36pt;
+	text-align: center;
+}
+
+.subheading {
+	font-size: 16pt;
+	text-align: center;
+}
